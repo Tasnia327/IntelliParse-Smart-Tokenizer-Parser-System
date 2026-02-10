@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+
+int main() {    
+     number;
+
+    cout << "Enter an integer: ";
+    cin >> number; // hello
+
+    cout << "You entered  << number;    
+    return 0; // comment 
+}
